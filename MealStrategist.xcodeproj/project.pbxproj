@@ -1,0 +1,458 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		MS200001 /* MealStrategistApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100001 /* MealStrategistApp.swift */; };
+		MS200002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100002 /* ContentView.swift */; };
+		MS200003 /* DataModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100003 /* DataModel.swift */; };
+		MS200004 /* DecisionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100004 /* DecisionEngine.swift */; };
+		MS200005 /* MockData.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100005 /* MockData.swift */; };
+		MS200006 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = MS100006 /* Assets.xcassets */; };
+		MS200007 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100008 /* AppTheme.swift */; };
+		MS200008 /* FoodItem+UI.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100009 /* FoodItem+UI.swift */; };
+		MS200009 /* MealDecision+UI.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100010 /* MealDecision+UI.swift */; };
+		MS200010 /* SampleDataSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100011 /* SampleDataSeeder.swift */; };
+		MS200011 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100012 /* MainTabView.swift */; };
+		MS200012 /* TonightView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100013 /* TonightView.swift */; };
+		MS200013 /* InventoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100014 /* InventoryView.swift */; };
+		MS200014 /* FoodItemFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100015 /* FoodItemFormView.swift */; };
+		MS200015 /* FoodItemRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100016 /* FoodItemRowView.swift */; };
+		MS200016 /* MealLogListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100017 /* MealLogListView.swift */; };
+		MS200017 /* MealLogFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100018 /* MealLogFormView.swift */; };
+		MS200018 /* WasteStatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100019 /* WasteStatsView.swift */; };
+		MS200019 /* MealDecisionDisplay.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100020 /* MealDecisionDisplay.swift */; };
+		MS200030 /* MealTagCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100030 /* MealTagCatalog.swift */; };
+		MS200031 /* MealCandidate.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100031 /* MealCandidate.swift */; };
+		MS200032 /* TonightRecommendationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100032 /* TonightRecommendationService.swift */; };
+		MS200033 /* TagCategoryScrollRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100033 /* TagCategoryScrollRow.swift */; };
+		MS200034 /* LotteryDrawView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100034 /* LotteryDrawView.swift */; };
+		MS200035 /* ItemAvatarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100035 /* ItemAvatarView.swift */; };
+		MS200036 /* EmojiPhotoPickerSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100036 /* EmojiPhotoPickerSection.swift */; };
+		MS200037 /* TagMatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100037 /* TagMatcher.swift */; };
+		MS200039 /* LargeItemPhotoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100039 /* LargeItemPhotoView.swift */; };
+		MS200040 /* UserTagStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100040 /* UserTagStorage.swift */; };
+		MS200041 /* KeyboardDismiss.swift in Sources */ = {isa = PBXBuildFile; fileRef = MS100041 /* KeyboardDismiss.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		MS100001 /* MealStrategistApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealStrategistApp.swift; sourceTree = "<group>"; };
+		MS100002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		MS100003 /* DataModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataModel.swift; sourceTree = "<group>"; };
+		MS100004 /* DecisionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DecisionEngine.swift; sourceTree = "<group>"; };
+		MS100005 /* MockData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockData.swift; sourceTree = "<group>"; };
+		MS100006 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		MS100007 /* MealStrategist.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MealStrategist.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		MS100008 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		MS100009 /* FoodItem+UI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FoodItem+UI.swift"; sourceTree = "<group>"; };
+		MS100010 /* MealDecision+UI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MealDecision+UI.swift"; sourceTree = "<group>"; };
+		MS100011 /* SampleDataSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleDataSeeder.swift; sourceTree = "<group>"; };
+		MS100012 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		MS100013 /* TonightView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TonightView.swift; sourceTree = "<group>"; };
+		MS100014 /* InventoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryView.swift; sourceTree = "<group>"; };
+		MS100015 /* FoodItemFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodItemFormView.swift; sourceTree = "<group>"; };
+		MS100016 /* FoodItemRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodItemRowView.swift; sourceTree = "<group>"; };
+		MS100017 /* MealLogListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealLogListView.swift; sourceTree = "<group>"; };
+		MS100018 /* MealLogFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealLogFormView.swift; sourceTree = "<group>"; };
+		MS100019 /* WasteStatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WasteStatsView.swift; sourceTree = "<group>"; };
+		MS100020 /* MealDecisionDisplay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealDecisionDisplay.swift; sourceTree = "<group>"; };
+		MS100030 /* MealTagCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealTagCatalog.swift; sourceTree = "<group>"; };
+		MS100031 /* MealCandidate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealCandidate.swift; sourceTree = "<group>"; };
+		MS100032 /* TonightRecommendationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TonightRecommendationService.swift; sourceTree = "<group>"; };
+		MS100033 /* TagCategoryScrollRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagCategoryScrollRow.swift; sourceTree = "<group>"; };
+		MS100034 /* LotteryDrawView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LotteryDrawView.swift; sourceTree = "<group>"; };
+		MS100035 /* ItemAvatarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemAvatarView.swift; sourceTree = "<group>"; };
+		MS100036 /* EmojiPhotoPickerSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiPhotoPickerSection.swift; sourceTree = "<group>"; };
+		MS100037 /* TagMatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagMatcher.swift; sourceTree = "<group>"; };
+		MS100039 /* LargeItemPhotoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LargeItemPhotoView.swift; sourceTree = "<group>"; };
+		MS100040 /* UserTagStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserTagStorage.swift; sourceTree = "<group>"; };
+		MS100041 /* KeyboardDismiss.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardDismiss.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		MS300001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		MS400001 = {
+			isa = PBXGroup;
+			children = (
+				MS400002 /* MealStrategist */,
+				MS400003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		MS400002 /* MealStrategist */ = {
+			isa = PBXGroup;
+			children = (
+				MS100001 /* MealStrategistApp.swift */,
+				MS100002 /* ContentView.swift */,
+				MS400007 /* Views */,
+				MS400004 /* Models */,
+				MS400005 /* Engine */,
+				MS400006 /* Mock */,
+				MS400008 /* Theme */,
+				MS400009 /* Helpers */,
+				MS100006 /* Assets.xcassets */,
+			);
+			path = MealStrategist;
+			sourceTree = "<group>";
+		};
+		MS400003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				MS100007 /* MealStrategist.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		MS400004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				MS100003 /* DataModel.swift */,
+				MS100030 /* MealTagCatalog.swift */,
+				MS100031 /* MealCandidate.swift */,
+				MS100040 /* UserTagStorage.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		MS400005 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				MS100004 /* DecisionEngine.swift */,
+				MS100032 /* TonightRecommendationService.swift */,
+				MS100037 /* TagMatcher.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		MS400006 /* Mock */ = {
+			isa = PBXGroup;
+			children = (
+				MS100005 /* MockData.swift */,
+			);
+			path = Mock;
+			sourceTree = "<group>";
+		};
+		MS400007 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				MS100012 /* MainTabView.swift */,
+				MS400010 /* Tonight */,
+				MS400011 /* Inventory */,
+				MS400012 /* Meals */,
+				MS400013 /* Stats */,
+				MS400014 /* Shared */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		MS400008 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				MS100008 /* AppTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		MS400009 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				MS100009 /* FoodItem+UI.swift */,
+				MS100010 /* MealDecision+UI.swift */,
+				MS100011 /* SampleDataSeeder.swift */,
+				MS100020 /* MealDecisionDisplay.swift */,
+				MS100041 /* KeyboardDismiss.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		MS400010 /* Tonight */ = {
+			isa = PBXGroup;
+			children = (
+				MS100013 /* TonightView.swift */,
+				MS100033 /* TagCategoryScrollRow.swift */,
+				MS100034 /* LotteryDrawView.swift */,
+			);
+			path = Tonight;
+			sourceTree = "<group>";
+		};
+		MS400014 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				MS100035 /* ItemAvatarView.swift */,
+				MS100036 /* EmojiPhotoPickerSection.swift */,
+				MS100039 /* LargeItemPhotoView.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		MS400011 /* Inventory */ = {
+			isa = PBXGroup;
+			children = (
+				MS100014 /* InventoryView.swift */,
+				MS100015 /* FoodItemFormView.swift */,
+				MS100016 /* FoodItemRowView.swift */,
+			);
+			path = Inventory;
+			sourceTree = "<group>";
+		};
+		MS400012 /* Meals */ = {
+			isa = PBXGroup;
+			children = (
+				MS100017 /* MealLogListView.swift */,
+				MS100018 /* MealLogFormView.swift */,
+			);
+			path = Meals;
+			sourceTree = "<group>";
+		};
+		MS400013 /* Stats */ = {
+			isa = PBXGroup;
+			children = (
+				MS100019 /* WasteStatsView.swift */,
+			);
+			path = Stats;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		MS500001 /* MealStrategist */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = MS700003 /* Build configuration list for PBXNativeTarget "MealStrategist" */;
+			buildPhases = (
+				MS600001 /* Sources */,
+				MS300001 /* Frameworks */,
+				MS600002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MealStrategist;
+			productName = MealStrategist;
+			productReference = MS100007 /* MealStrategist.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		MS800001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					MS500001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = MS700001 /* Build configuration list for PBXProject "MealStrategist" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = MS400001;
+			productRefGroup = MS400003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				MS500001 /* MealStrategist */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		MS600002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				MS200006 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		MS600001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				MS200001 /* MealStrategistApp.swift in Sources */,
+				MS200002 /* ContentView.swift in Sources */,
+				MS200003 /* DataModel.swift in Sources */,
+				MS200004 /* DecisionEngine.swift in Sources */,
+				MS200005 /* MockData.swift in Sources */,
+				MS200007 /* AppTheme.swift in Sources */,
+				MS200008 /* FoodItem+UI.swift in Sources */,
+				MS200009 /* MealDecision+UI.swift in Sources */,
+				MS200010 /* SampleDataSeeder.swift in Sources */,
+				MS200011 /* MainTabView.swift in Sources */,
+				MS200012 /* TonightView.swift in Sources */,
+				MS200013 /* InventoryView.swift in Sources */,
+				MS200014 /* FoodItemFormView.swift in Sources */,
+				MS200015 /* FoodItemRowView.swift in Sources */,
+				MS200016 /* MealLogListView.swift in Sources */,
+				MS200017 /* MealLogFormView.swift in Sources */,
+				MS200018 /* WasteStatsView.swift in Sources */,
+				MS200019 /* MealDecisionDisplay.swift in Sources */,
+				MS200030 /* MealTagCatalog.swift in Sources */,
+				MS200031 /* MealCandidate.swift in Sources */,
+				MS200032 /* TonightRecommendationService.swift in Sources */,
+				MS200033 /* TagCategoryScrollRow.swift in Sources */,
+				MS200034 /* LotteryDrawView.swift in Sources */,
+				MS200035 /* ItemAvatarView.swift in Sources */,
+				MS200036 /* EmojiPhotoPickerSection.swift in Sources */,
+				MS200037 /* TagMatcher.swift in Sources */,
+				MS200039 /* LargeItemPhotoView.swift in Sources */,
+				MS200040 /* UserTagStorage.swift in Sources */,
+				MS200041 /* KeyboardDismiss.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		MS900001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		MS900002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		MS900003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RPCGA226XW;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "饭点军师";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "用于给食材和饮食记录添加照片";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mealstrategist.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		MS900004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RPCGA226XW;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "饭点军师";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "用于给食材和饮食记录添加照片";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mealstrategist.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		MS700001 /* Build configuration list for PBXProject "MealStrategist" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				MS900001 /* Debug */,
+				MS900002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		MS700003 /* Build configuration list for PBXNativeTarget "MealStrategist" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				MS900003 /* Debug */,
+				MS900004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = MS800001 /* Project object */;
+}
